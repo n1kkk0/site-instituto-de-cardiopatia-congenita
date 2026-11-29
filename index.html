@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d2b45">
+  <meta name="description" content="Conheça a demonstração do formulário de acolhimento do Instituto de Cardiopatia Congênita.">
+  <title>Acolhimento | ICC — Instituto de Cardiopatia Congênita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lato:wght@400;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/webp" href="../assets/logoicc.webp">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="./acolhimento.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="ICC, voltar à página inicial"><span class="brand-mark" aria-hidden="true"><img src="../assets/logoicc.webp" alt=""></span><span class="brand-type"><strong>ICC</strong><small>Instituto de<br>Cardiopatia Congênita</small></span></a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="menu-principal" aria-label="Navegação principal"><a href="../#sobre">Sobre</a><a href="../#atuacao">Atuação</a><a href="../#historia">Nossa história</a><a href="../#parcerias">Parcerias</a><a href="./" aria-current="page">Acolhimento</a><a href="../faca-parte/">Faça parte</a><a class="nav-contact" href="../#doar">Quero apoiar <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="welcome" aria-labelledby="page-title">
+      <div class="container welcome-grid">
+        <div><p class="section-kicker">Acolhimento ICC</p><h1 id="page-title">Você não está <em>sozinho.</em></h1><p class="welcome-subtitle">O primeiro passo para o acolhimento começa aqui.</p><p class="welcome-description">Cada coração tem uma história. Estamos aqui para ouvir, orientar e acolher você e sua família.</p></div>
+        <div class="welcome-note"><span aria-hidden="true">♡</span><p>Um espaço para contar o que é importante para você, no seu tempo.</p><small>Tempo estimado: 5 minutos</small></div>
+      </div>
+    </section>
+
+    <section class="form-area" aria-label="Formulário de acolhimento">
+      <div class="container">
+        <div class="demo-notice" role="note"><strong>Modo de demonstração</strong><span>Este formulário ainda não recebe solicitações. Use apenas dados fictícios para conhecer a experiência.</span></div>
+        <div class="form-layout">
+          <aside class="form-aside" aria-label="Etapas do formulário">
+            <p class="aside-kicker">Sua jornada</p>
+            <p class="step-count" id="step-indicator" aria-live="polite">Etapa 1 de 5</p>
+            <div class="progress-track" role="progressbar" aria-label="Progresso do formulário" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20"><div class="progress-fill" id="progress-fill"></div></div>
+            <ol class="step-list" id="step-list"><li class="is-current" aria-current="step">Identificação</li><li>Sobre o paciente</li><li>Necessidades</li><li>Contato</li><li>Privacidade e envio</li></ol>
+            <div class="aside-help"><span aria-hidden="true">♥</span><p>Você pode voltar e revisar suas respostas a qualquer momento.</p></div>
+          </aside>
+
+          <div class="form-panel" id="form-panel">
+            <form id="acolhimento-form" novalidate autocomplete="off">
+              <p class="form-status" id="form-status" role="alert" hidden></p>
+
+              <section class="form-step" data-step="0" aria-labelledby="step-title-1">
+                <p class="step-eyebrow">01 / 05</p><h2 id="step-title-1">Vamos começar por você.</h2><p class="step-intro">Conte-nos quem está buscando acolhimento. Os campos com <span class="required-mark">*</span> são obrigatórios.</p>
+                <div class="field-grid">
+                  <div class="field field-full"><label for="name">Nome completo <span class="required-mark">*</span></label><input id="name" name="name" type="text" autocomplete="name" maxlength="120" required data-error="Informe seu nome completo para continuar."></div>
+                  <div class="field"><label for="city">Cidade <span class="required-mark">*</span></label><input id="city" name="city" type="text" autocomplete="address-level2" maxlength="80" required data-error="Informe sua cidade."></div>
+                  <div class="field"><label for="state">Estado <span class="required-mark">*</span></label><select id="state" name="state" autocomplete="address-level1" required data-error="Selecione seu estado."><option value="">Selecione</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option></select></div>
+                  <div class="field field-full"><label for="relationship">Para quem você busca acolhimento? <span class="required-mark">*</span></label><select id="relationship" name="relationship" required data-error="Conte-nos para quem você busca acolhimento."><option value="">Selecione uma opção</option><option value="self">Para mim</option><option value="child">Para meu filho ou minha filha</option><option value="pregnancy">Para meu bebê, durante a gestação</option><option value="family">Para outro familiar</option><option value="accompanied">Para uma pessoa que acompanho</option><option value="other">Outro</option></select></div>
+                </div>
+              </section>
+
+              <section class="form-step" data-step="1" aria-labelledby="step-title-2" hidden>
+                <p class="step-eyebrow">02 / 05</p><h2 id="step-title-2">Sobre a pessoa acolhida.</h2><p class="step-intro">Essas informações são opcionais. Compartilhe apenas o que fizer sentido neste momento.</p>
+                <div class="field-grid">
+                  <div class="field field-full"><label for="age">Faixa etária</label><select id="age" name="age"><option value="">Prefiro escolher depois</option><option>Bebê em gestação</option><option>Menos de 1 ano</option><option>1 a 5 anos</option><option>6 a 12 anos</option><option>13 a 17 anos</option><option>18 anos ou mais</option><option>Prefiro não informar</option></select></div>
+                  <div class="field field-full"><label for="diagnosis">Existe diagnóstico de cardiopatia congênita?</label><select id="diagnosis" name="diagnosis"><option value="">Selecione se desejar</option><option value="yes">Sim</option><option>Em investigação</option><option>Não sei informar</option><option>Prefiro não informar</option></select></div>
+                  <div class="field field-full conditional" id="cardiopathy-field" hidden><label for="cardiopathy">Qual é a cardiopatia? <span class="optional">opcional</span></label><input id="cardiopathy" name="cardiopathy" type="text" maxlength="120" placeholder="Se souber, escreva aqui"></div>
+                  <div class="field field-full"><label for="moment">Momento atual</label><select id="moment" name="moment"><option value="">Selecione se desejar</option><option>Diagnóstico recente</option><option>Aguardando consultas ou exames</option><option>Aguardando cirurgia</option><option>Em internação</option><option>Em recuperação pós-cirúrgica</option><option>Em acompanhamento contínuo</option><option>Vivenciando um luto</option><option>Outro</option><option>Prefiro não informar</option></select></div>
+                </div>
+              </section>
+
+              <section class="form-step" data-step="2" aria-labelledby="step-title-3" hidden>
+                <p class="step-eyebrow">03 / 05</p><h2 id="step-title-3">Como podemos acolher você?</h2><p class="step-intro">Você pode escolher mais de uma opção. Conte-nos o que faria diferença para você neste momento.</p>
+                <fieldset class="choice-group"><legend>O que é importante para você agora?</legend><div class="choice-grid">
+                  <label class="choice"><input type="checkbox" name="needs" value="escuta"><span>Acolhimento e escuta emocional</span></label>
+                  <label class="choice"><input type="checkbox" name="needs" value="informacao"><span>Informações sobre cardiopatias congênitas</span></label>
+                  <label class="choice"><input type="checkbox" name="needs" value="tratamento"><span>Orientação sobre acesso a tratamento</span></label>
+                  <label class="choice"><input type="checkbox" name="needs" value="direitos"><span>Orientação sobre direitos e benefícios</span></label>
+                  <label class="choice"><input type="checkbox" name="needs" value="internacao"><span>Apoio durante internação ou cirurgia</span></label>
+                  <label class="choice"><input type="checkbox" name="needs" value="social"><span>Apoio social à família</span></label>
+                  <label class="choice"><input id="need-financial" type="checkbox" name="needs" value="financeiro"><span>Auxílio financeiro</span></label>
+                  <label class="choice"><input type="checkbox" name="needs" value="deslocamento"><span>Orientação sobre auxílio para deslocamento</span></label>
+                  <label class="choice"><input type="checkbox" name="needs" value="itens"><span>Orientação sobre auxílio com itens básicos</span></label>
+                  <label class="choice"><input type="checkbox" name="needs" value="familias"><span>Contato com outras famílias</span></label>
+                  <label class="choice"><input type="checkbox" name="needs" value="luto"><span>Acolhimento no luto</span></label>
+                  <label class="choice"><input type="checkbox" name="needs" value="indefinido"><span>Ainda não sei qual apoio preciso</span></label>
+                  <label class="choice"><input id="need-other" type="checkbox" name="needs" value="outro"><span>Outro</span></label>
+                </div></fieldset>
+                <div class="field conditional" id="financial-field" hidden><label for="financial-details">Com o que o auxílio financeiro ajudaria agora? <span class="optional">opcional</span></label><input id="financial-details" name="financialDetails" type="text" maxlength="240" placeholder="Por exemplo: deslocamento, estadia ou alimentação"></div>
+                <div class="field conditional" id="need-other-field" hidden><label for="need-other-text">Conte-nos qual é a necessidade <span class="optional">opcional</span></label><input id="need-other-text" name="needOtherText" type="text" maxlength="160"></div>
+                <div class="field story-field"><label for="story">Gostaria de nos contar um pouco da sua história? <span class="optional">opcional</span></label><textarea id="story" name="story" rows="5" maxlength="1500" placeholder="Este espaço é seu. Compartilhe o que achar importante para iniciarmos seu acolhimento."></textarea><small>Compartilhe apenas o necessário neste primeiro contato.</small></div>
+              </section>
+
+              <section class="form-step" data-step="3" aria-labelledby="step-title-4" hidden>
+                <p class="step-eyebrow">04 / 05</p><h2 id="step-title-4">Como prefere conversar?</h2><p class="step-intro">Escolha um canal para contato. Nesta demonstração, nenhum contato será realizado.</p>
+                <fieldset class="choice-group" id="channel-group"><legend>Canal de contato preferencial <span class="required-mark">*</span></legend><div class="channel-grid"><label class="channel-choice"><input type="radio" name="channel" value="whatsapp"><span>WhatsApp</span></label><label class="channel-choice"><input type="radio" name="channel" value="phone"><span>Ligação telefônica</span></label><label class="channel-choice"><input type="radio" name="channel" value="email"><span>E-mail</span></label></div></fieldset>
+                <div class="field conditional" id="whatsapp-field" hidden><label for="whatsapp">Número de WhatsApp com DDD <span class="required-mark">*</span></label><input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="(51) 99999-9999" data-error="Informe um WhatsApp válido com DDD."></div>
+                <div class="field conditional" id="phone-field" hidden><label for="phone">Telefone com DDD <span class="required-mark">*</span></label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="(51) 99999-9999" data-error="Informe um telefone válido com DDD."></div>
+                <div class="field conditional" id="email-field" hidden><label for="email">E-mail para contato <span class="required-mark">*</span></label><input id="email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="180" placeholder="voce@exemplo.com" data-error="Informe um e-mail válido."></div>
+                <div class="field time-field"><label for="contact-time">Melhor horário para contato <span class="optional">opcional</span></label><select id="contact-time" name="contactTime"><option value="">Selecione se desejar</option><option>Manhã</option><option>Tarde</option><option>Noite</option><option>Qualquer horário</option></select></div>
+              </section>
+
+              <section class="form-step" data-step="4" aria-labelledby="step-title-5" hidden>
+                <p class="step-eyebrow">05 / 05</p><h2 id="step-title-5">Privacidade e cuidado.</h2><p class="step-intro">Antes de finalizar, saiba como as informações seriam usadas em uma versão ativa do serviço.</p>
+                <div class="privacy-box"><h3>Aviso preliminar de privacidade</h3><p>O ICC pretende usar os dados deste formulário apenas para compreender a solicitação de acolhimento e entrar em contato pelo canal escolhido. Informações sobre saúde e sobre crianças exigem proteção especial e acesso restrito à equipe autorizada.</p><p>Este texto e a base legal do tratamento ainda dependem de validação institucional, jurídica e de segurança. <strong>Nesta demonstração, nada é enviado ou armazenado pelo site.</strong></p></div>
+                <div class="consent-list"><label class="consent"><input id="privacy-read" name="privacyRead" type="checkbox" required data-error="Confirme que leu o aviso preliminar."><span>Li o aviso preliminar de privacidade e entendo que esta versão é uma demonstração. <b>*</b></span></label><label class="consent"><input id="contact-consent" name="contactConsent" type="checkbox" required data-error="Confirme a finalidade de contato para continuar."><span>Entendo que, quando o serviço estiver ativo, estes dados seriam usados para contato sobre o acolhimento. <b>*</b></span></label><label class="consent conditional" id="third-party-consent" hidden><input id="third-party" name="thirdParty" type="checkbox" data-error="Confirme que pode compartilhar informações dessa pessoa."><span>Declaro que tenho legitimidade para compartilhar as informações da pessoa para quem busco acolhimento. <b>*</b></span></label></div>
+                <div class="emergency" role="note"><strong>Atenção</strong><p>Este formulário não é um canal de emergência médica. Em situações de emergência, procure atendimento médico imediato ou ligue para o SAMU (192).</p></div>
+              </section>
+
+              <div class="form-actions"><button class="back-button" id="back-button" type="button" hidden>← Voltar</button><button class="button button-primary next-button" id="next-button" type="submit">Continuar <span aria-hidden="true">→</span></button></div>
+            </form>
+            <div class="demo-complete" id="demo-complete" hidden tabindex="-1"><span class="complete-icon" aria-hidden="true">♡</span><p class="step-eyebrow">Demonstração concluída</p><h2>Você conheceu o primeiro passo.</h2><p>Nenhuma solicitação foi enviada ou recebida pelo ICC. A experiência de acolhimento poderá ser ativada após a integração segura e a validação do Instituto.</p><div class="complete-actions"><a class="button button-primary" href="../">Voltar à página inicial <span aria-hidden="true">↗</span></a><button class="back-button" id="restart-button" type="button">Recomeçar demonstração</button></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-shell"><div class="footer-main"><div class="footer-about"><a class="brand brand-footer" href="../" aria-label="ICC, voltar à página inicial"><span class="brand-mark" aria-hidden="true"><img src="../assets/logoicc.webp" alt=""></span><span class="brand-type"><strong>ICC</strong><small>Instituto de<br>Cardiopatia Congênita</small></span></a><p>Acolher, orientar e transformar histórias.</p></div><nav class="footer-nav" aria-label="Navegação do rodapé"><span>Explore o site</span><div><a href="../#sobre">Sobre o ICC</a><a href="../#atuacao">Nossa atuação</a><a href="../#parcerias">Parcerias</a><a href="../#doar">Doações</a></div></nav><div class="footer-contact"><span>Fale com o ICC</span><a href="mailto:institutoccongenita@gmail.com">institutoccongenita@gmail.com</a><a href="../#contato">Outras formas de contato <span aria-hidden="true">↗</span></a></div></div><div class="footer-bottom"><span>© <span id="year"></span> ICC. Todos os direitos reservados.</span><span class="footer-credit">Feito por <strong>Nicolas Martins</strong><span aria-hidden="true">♥</span></span></div></div></footer>
+  <script src="../script.js"></script>
+  <script src="./acolhimento.js"></script>
+</body>
+</html>
