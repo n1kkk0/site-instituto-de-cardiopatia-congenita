@@ -1,0 +1,38 @@
+{
+  "outputDirectory": "dist",
+  "framework": null,
+  "functions": {
+    "api/formularios.py": {
+      "maxDuration": 40
+    }
+  },
+  "headers": [
+    {
+      "source": "/acolhimento/:path*",
+      "headers": [
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/faca-parte/:path*",
+      "headers": [
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    }
+  ],
+  "buildCommand": ""
+}

@@ -1,0 +1,33 @@
+# Credenciais
+.env
+.env.*
+!.env.example
+
+credentials.json
+client_secret*.json
+token.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Bancos de dados locais
+*.sqlite3
+
+# Dependencias
+node_modules/
+
+# Ambientes de desenvolvimento
+.vercel/
+.openai/
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+.vercel
+.env*
+!.env.example

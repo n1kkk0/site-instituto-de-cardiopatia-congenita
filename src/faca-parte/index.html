@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d2b45">
+  <meta name="description" content="Conheça as formas de contribuir com o ICC.">
+  <title>Faça parte | ICC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lato:wght@400;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/webp" href="../assets/logoicc.webp">
+  <link rel="stylesheet" href="../styles.css?v=mobile-icc-2">
+  <link rel="stylesheet" href="../acolhimento/acolhimento.css?v=mobile-icc">
+  <link rel="stylesheet" href="./faca-parte.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="ICC, voltar à página inicial"><span class="brand-mark" aria-hidden="true"><img src="../assets/logoicc.webp" alt=""></span><span class="brand-type"><strong>ICC</strong><small>Instituto de<br>Cardiopatia Congênita</small></span></a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="menu-principal" aria-label="Navegação principal">
+        <a href="../#sobre">Sobre</a><a href="../#atuacao">Atuação</a><a href="../#historia">Nossa história</a><a href="../#parcerias">Parcerias</a>
+        <a href="../acolhimento/">Acolhimento</a><a href="../#contato">Contato</a><a class="nav-contact" href="../faca-parte/#formulario" aria-current="page">Quero apoiar</a><div class="nav-socials" aria-label="Contato rápido"><a href="https://www.instagram.com/institutocardiopatiacongenita/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do ICC"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".7"/></svg></a><a href="mailto:institutoccongenita@gmail.com" aria-label="Enviar email para o ICC"><svg class="gmail-icon" viewBox="0 0 24 24" aria-hidden="true"><path class="gmail-red" d="M3 6.5 12 13l9-6.5"/><path class="gmail-blue" d="M3 6.5V18"/><path class="gmail-green" d="M21 6.5V18"/><path class="gmail-yellow" d="M3 18h18"/></svg></a></div>
+      </nav>
+    </div>
+  </header>
+
+<main id="conteudo">
+<section class="welcome"><div class="container">
+<h1>Faça parte dessa <em>causa.</em></h1>
+<p class="welcome-description">Todo gesto de solidariedade pode transformar uma história. Junte-se ao ICC e ajude a construir uma rede de cuidado, esperança e acolhimento.</p>
+<a class="button button-primary support-start" href="#formulario">Quero contribuir</a>
+</div></section>
+<section class="form-area" id="formulario" aria-label="Formulário de apoiadores e voluntariado"><div class="container">
+<div class="demo-notice" role="note"><strong>Envio ao ICC</strong><span>As respostas serão encaminhadas ao email oficial do ICC. Não inclua informações de saúde.</span></div>
+<noscript><p>Ative o JavaScript para enviar o formulário.</p></noscript>
+<div class="form-layout">
+<aside class="form-aside" aria-label="Etapas do formulário">
+<p class="step-count" id="step-indicator" aria-live="polite">Etapa 1 de 5</p>
+<div class="progress-track" role="progressbar" aria-label="Progresso" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20"><div id="progress-fill" class="progress-fill"></div></div>
+<ol class="step-list"><li>Identificação</li><li>Forma de contribuição</li><li>Perfil e disponibilidade</li><li>Contato</li><li>Privacidade e confirmação</li></ol>
+</aside>
+<div class="form-panel">
+<form id="support-form" method="post" action="/api/formularios" novalidate autocomplete="off" hidden>
+<p id="form-status" class="form-status" role="alert" hidden></p>
+<section class="form-step" aria-labelledby="step-0" >
+<h2 id="step-0" tabindex="-1">Identificação</h2>
+<p>Os campos com * são obrigatórios.</p>
+<div class="field-grid"><div class="field"><label for="profile">Perfil *</label><select name="profile" id="profile" required><option value="">Selecione</option><option>Pessoa física</option><option>Empresa</option><option>Instituição</option></select></div><div class="field"><label for="name">Nome completo do responsável *</label><input type="text" name="name" id="name" required maxlength="120"></div><div class="field"><label for="city">Cidade *</label><input type="text" name="city" id="city" required maxlength="120"></div><div class="field"><label for="state">Estado *</label><select name="state" id="state" required><option value="">Selecione</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option></select></div></div><fieldset id="organization" class="support-group" hidden disabled><legend>Sobre a organização</legend><div class="field-grid"><div class="field"><label for="organizationName">Nome da organização *</label><input type="text" name="organizationName" id="organizationName" required maxlength="120"></div><div class="field"><label for="role">Cargo ou função</label><input type="text" name="role" id="role" maxlength="100"></div></div></fieldset>
+</section>
+<section class="form-step" aria-labelledby="step-1" hidden>
+<h2 id="step-1" tabindex="-1">Forma de contribuição</h2>
+
+<p>Escolha uma ou mais opções.</p><div class="choice-grid support-choices"><label class="choice"><input type="checkbox" name="modes" value="voluntariado"><span><strong>Voluntariado</strong><small>Dedique tempo a ações do ICC.</small></span></label><label class="choice"><input type="checkbox" name="modes" value="financeiro"><span><strong>Apoio financeiro</strong><small>Converse sobre formas de contribuir.</small></span></label><label class="choice"><input type="checkbox" name="modes" value="materiais"><span><strong>Doação de materiais</strong><small>Ofereça itens para as ações do Instituto.</small></span></label><label class="choice"><input type="checkbox" name="modes" value="parceria"><span><strong>Parceria institucional</strong><small>Construa ações com a sua organização.</small></span></label><label class="choice"><input type="checkbox" name="modes" value="servicos"><span><strong>Serviços profissionais</strong><small>Compartilhe sua experiência profissional.</small></span></label><label class="choice"><input type="checkbox" name="modes" value="divulgacao"><span><strong>Divulgação da causa</strong><small>Ajude a levar a causa a mais pessoas.</small></span></label><label class="choice"><input type="checkbox" name="modes" value="indefinido"><span><strong>Ainda não sei como contribuir</strong><small>Conheça as possibilidades com o ICC.</small></span></label></div>
+</section>
+<section class="form-step" aria-labelledby="step-2" hidden>
+<h2 id="step-2" tabindex="-1">Perfil e disponibilidade</h2>
+
+<fieldset id="volunteer" class="support-group" hidden disabled><legend>Voluntariado e serviços profissionais</legend><div class="field-grid"><div class="field"><label for="profession">Profissão ou área de formação</label><input type="text" name="profession" id="profession" maxlength="120"></div><div class="field"><label for="adult">Você tem 18 anos ou mais? *</label><select name="adult" id="adult" required><option value="">Selecione</option><option>Sim</option><option>Não</option></select></div><div class="field"><label for="experience">Já participou de voluntariado?</label><select name="experience" id="experience" ><option value="">Selecione</option><option>Sim</option><option>Não</option></select></div><div class="field"><label for="availability">Disponibilidade semanal</label><select name="availability" id="availability" ><option value="">Selecione</option><option>Até 2 horas semanais</option><option>2 a 5 horas semanais</option><option>5 a 10 horas semanais</option><option>Mais de 10 horas semanais</option><option>Ações pontuais e eventos</option><option>A combinar</option></select></div><div class="field"><label for="format">Formato de atuação</label><select name="format" id="format" ><option value="">Selecione</option><option>Presencial</option><option>Remoto</option><option>Híbrido</option><option>Sem preferência</option></select></div></div><p id="minor" role="status" hidden>A participação de menores dependerá das condições estabelecidas pelo Instituto.</p><p>Atividades profissionais regulamentadas dependem de avaliação de qualificação e credenciais.</p><p><strong>Áreas de interesse</strong></p><div class="choice-grid support-choices"><label class="choice"><input type="checkbox" name="areas" value="Acolhimento e apoio às famílias"><span><strong>Acolhimento e apoio às famílias</strong></span></label><label class="choice"><input type="checkbox" name="areas" value="Organização de eventos e campanhas"><span><strong>Organização de eventos e campanhas</strong></span></label><label class="choice"><input type="checkbox" name="areas" value="Comunicação e marketing"><span><strong>Comunicação e marketing</strong></span></label><label class="choice"><input type="checkbox" name="areas" value="Captação de recursos"><span><strong>Captação de recursos</strong></span></label><label class="choice"><input type="checkbox" name="areas" value="Saúde e bem-estar"><span><strong>Saúde e bem-estar</strong></span></label><label class="choice"><input type="checkbox" name="areas" value="Psicologia e assistência social"><span><strong>Psicologia e assistência social</strong></span></label><label class="choice"><input type="checkbox" name="areas" value="Administrativo e financeiro"><span><strong>Administrativo e financeiro</strong></span></label><label class="choice"><input type="checkbox" name="areas" value="Tecnologia e desenvolvimento"><span><strong>Tecnologia e desenvolvimento</strong></span></label><label class="choice"><input type="checkbox" name="areas" value="Logística e distribuição de doações"><span><strong>Logística e distribuição de doações</strong></span></label><label class="choice"><input type="checkbox" name="areas" value="Educação e conscientização"><span><strong>Educação e conscientização</strong></span></label><label class="choice"><input type="checkbox" name="areas" value="Outras atividades"><span><strong>Outras atividades</strong></span></label><label class="choice"><input type="checkbox" name="areas" value="Onde houver necessidade"><span><strong>Onde houver necessidade</strong></span></label></div></fieldset><fieldset id="financial" class="support-group" hidden disabled><legend>Apoio financeiro</legend><div class="choice-grid support-choices"><label class="choice"><input type="checkbox" name="financialModes" value="Contribuição pontual"><span><strong>Contribuição pontual</strong></span></label><label class="choice"><input type="checkbox" name="financialModes" value="Contribuição mensal"><span><strong>Contribuição mensal</strong></span></label><label class="choice"><input type="checkbox" name="financialModes" value="Patrocínio de projetos ou campanhas"><span><strong>Patrocínio de projetos ou campanhas</strong></span></label><label class="choice"><input type="checkbox" name="financialModes" value="Gostaria de conhecer as possibilidades"><span><strong>Gostaria de conhecer as possibilidades</strong></span></label></div></fieldset><fieldset id="materials" class="support-group" hidden disabled><legend>Doação de materiais</legend><div class="field"><label for="materialsDescription">Que materiais você gostaria de doar?</label><textarea name="materialsDescription" id="materialsDescription" maxlength="1000"></textarea></div></fieldset><fieldset id="partnership" class="support-group" hidden disabled><legend>Parceria institucional</legend><div class="choice-grid support-choices"><label class="choice"><input type="checkbox" name="partnershipModes" value="Patrocínio institucional"><span><strong>Patrocínio institucional</strong></span></label><label class="choice"><input type="checkbox" name="partnershipModes" value="Apoio a eventos e campanhas"><span><strong>Apoio a eventos e campanhas</strong></span></label><label class="choice"><input type="checkbox" name="partnershipModes" value="Parceria técnica ou profissional"><span><strong>Parceria técnica ou profissional</strong></span></label><label class="choice"><input type="checkbox" name="partnershipModes" value="Doações de produtos e serviços"><span><strong>Doações de produtos e serviços</strong></span></label><label class="choice"><input type="checkbox" name="partnershipModes" value="Projetos de responsabilidade social"><span><strong>Projetos de responsabilidade social</strong></span></label><label class="choice"><input type="checkbox" name="partnershipModes" value="Outra modalidade"><span><strong>Outra modalidade</strong></span></label></div><div class="field"><label for="website">Site da organização (opcional)</label><input type="url" name="website" id="website" placeholder="https://" maxlength="250"></div></fieldset><div class="field"><label for="motivation">O que motivou você a fazer parte do ICC? (opcional)</label><textarea name="motivation" id="motivation" maxlength="1000"></textarea></div>
+</section>
+<section class="form-step" aria-labelledby="step-3" hidden>
+<h2 id="step-3" tabindex="-1">Contato</h2>
+
+<div class="field-grid"><div class="field"><label for="email">Email *</label><input type="email" name="email" id="email" required maxlength="254" data-error="Informe um email válido para contato."></div><div class="field"><label for="phone">Telefone com DDD</label><input type="tel" name="phone" id="phone" pattern="\([0-9]{2}\) [0-9]{4,5}-[0-9]{4}" maxlength="15" data-error="Informe um telefone com DDD e 10 ou 11 dígitos."></div><div class="field"><label for="channel">Canal de contato preferencial *</label><select name="channel" id="channel" required><option value="">Selecione</option><option>WhatsApp</option><option>Telefone</option><option>Email</option></select></div><div class="field"><label for="source">Como conheceu o ICC?</label><select name="source" id="source" ><option value="">Selecione</option><option>Instagram</option><option>Outras redes sociais</option><option>Pesquisa na internet</option><option>Indicação de amigos ou familiares</option><option>Profissionais de saúde</option><option>Eventos e campanhas</option><option>Outros</option></select></div></div><p>O telefone é obrigatório se você preferir WhatsApp ou ligação.</p>
+</section>
+<section class="form-step" aria-labelledby="step-4" hidden>
+<h2 id="step-4" tabindex="-1">Privacidade e confirmação</h2>
+
+<p>O ICC usa as informações para avaliar sua manifestação de interesse e entrar em contato pelo canal escolhido. Ao enviar, suas respostas serão encaminhadas ao email oficial do ICC para análise e retorno.</p><p>O envio deste formulário representa uma manifestação de interesse e não estabelece automaticamente vínculo de voluntariado, compromisso financeiro ou parceria institucional.</p><div class="support-choices"><label class="choice"><input type="checkbox" name="privacyNotice" required data-error="Confirme que você leu o aviso de privacidade."><span>Li o aviso de privacidade. *</span></label><label class="choice"><input type="checkbox" name="updates"><span>Quero receber novidades, campanhas e comunicações do ICC (opcional).</span></label></div>
+</section>
+<div class="form-actions"><button id="back" type="button" class="button button-secondary" hidden>Voltar</button><button id="next" type="submit" class="button button-primary">Continuar</button></div>
+</form>
+<section class="form-success" id="demo-result" aria-labelledby="demo-result-title" hidden>
+              <span class="form-success__mark" aria-hidden="true">✓</span>
+              <div class="form-success__copy">
+                <h2 id="demo-result-title" tabindex="-1">Cadastro enviado</h2>
+                <p>Obrigado pelo interesse em apoiar o ICC. A equipe poderá entrar em contato pelo canal que você indicou.</p>
+                <div class="form-success__actions">
+                  <a class="button button-primary" href="../">Voltar ao início</a>
+                </div>
+              </div>
+            </section>
+</div></div></div></section>
+</main>
+<footer class="footer"><div class="container footer-shell"><div class="footer-main"><div class="footer-about"><a class="brand brand-footer" href="../" aria-label="ICC, voltar à página inicial"><span class="brand-mark" aria-hidden="true"><img src="../assets/logoicc.webp" alt=""></span><span class="brand-type"><strong>ICC</strong><small>Instituto de<br>Cardiopatia Congênita</small></span></a><p>Acolher, orientar e transformar histórias.</p></div><nav class="footer-nav" aria-label="Navegação do rodapé"><span>Explore o site</span><div><a href="../#sobre">Sobre o ICC</a><a href="../#atuacao">Nossa atuação</a><a href="../#parcerias">Parcerias</a><a href="../#doar">Doações</a></div></nav><div class="footer-contact">
+          <span>Fale com o ICC</span>
+          <ul class="footer-contact-list">
+            <li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=institutoccongenita%40gmail.com" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+              <span><span class="footer-contact-channel">Email:</span> institutoccongenita@gmail.com</span>
+            </a></li>
+            <li><a href="https://wa.me/5551991733563" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 16.5 3 21l4.6-1.5A9 9 0 1 0 4.5 16.5Z"/><path d="M8 8.2c.2-.8 1.1-1 1.5-.3l1.1 2c.2.4-.1.8-.5 1.2.7 1.3 1.5 2.1 2.8 2.8.4-.4.8-.7 1.2-.5l2 1.1c.7.4.5 1.3-.3 1.5-2.6.7-8.5-5.2-7.8-7.8Z"/></svg>
+              <span><span class="footer-contact-channel">WhatsApp:</span> (51) 99173-3563</span>
+            </a></li>
+            <li><a href="https://www.instagram.com/institutocardiopatiacongenita/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+              <span><span class="footer-contact-channel">Instagram:</span> @institutocardiopatiacongenita</span>
+            </a></li>
+          </ul>
+        </div></div><div class="footer-bottom"><span>© <span id="year"></span> ICC. Todos os direitos reservados.</span><span class="footer-credit">Feito por <a class="footer-credit-link" href="https://portfolio-nicolas-martins.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>Nicolas Martins</strong></a></span></div></div></footer>
+<script src="../script.js" defer></script>
+<script src="../envio-local.js" defer></script>
+<script src="./faca-parte.js" defer></script>
+</body>
+</html>

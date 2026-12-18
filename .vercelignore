@@ -1,0 +1,35 @@
+# Git e ambientes de desenvolvimento
+.git/
+.openai/
+.vercel/
+.vscode/
+
+# Fontes e compilacao local
+src/
+build.ps1
+
+# Credenciais
+.env*
+credentials.json
+client_secret*.json
+token.json
+
+# Python
+**/__pycache__/**
+*.pyc
+.venv/
+venv/
+
+# Bancos de dados locais
+*.sqlite3
+
+# Scripts exclusivamente locais
+executar_icc_local.py
+configurar_redis.py
+diagnostico_redis.py
+autorizar_google.py
+testar_email.py
+testar_formularios_mock.py
+
+# Dependencias locais
+node_modules/

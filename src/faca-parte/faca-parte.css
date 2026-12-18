@@ -1,0 +1,18 @@
+.support-start { margin-top: 24px; }
+#support-form h2 { margin-bottom: 20px; }
+#support-form .support-group {
+  min-inline-size: 0;
+  margin: 0 0 24px;
+  padding: 16px;
+  border: 1px solid #ddd5d1;
+  border-radius: 8px;
+}
+.support-group legend { color: var(--navy); font-weight: 700; padding-inline: 6px; }
+.support-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.support-choices small { display: block; margin-top: 4px; font-weight: 400; }
+.support-choices .choice:focus-within { outline: 2px solid var(--navy); outline-offset: 2px; }
+#support-form .form-actions { flex-wrap: wrap; }
+@media (max-width: 600px) {
+  .support-choices { grid-template-columns: 1fr; }
+}
+

@@ -43,7 +43,7 @@ function showStep(focus = true) {
   document.querySelector('#progress-fill').style.width = percent + '%';
   document.querySelector('#step-indicator').textContent = 'Etapa ' + (current + 1) + ' de 5';
   back.hidden = current === 0;
-  next.textContent = current === 4 ? 'Concluir demonstração' : 'Continuar';
+  next.textContent = current === 4 ? 'Enviar formulário' : 'Continuar';
   error.hidden = true;
   if (focus) steps[current].querySelector('h2').focus();
 }
@@ -66,7 +66,7 @@ back.addEventListener('click', () => {
   current -= 1;
   showStep();
 });
-form.addEventListener('submit', event => {
+form.addEventListener('submit', async event => {
   event.preventDefault();
   if (finished) return;
   refreshConditions();
@@ -89,10 +89,25 @@ form.addEventListener('submit', event => {
   }
   finished = true;
   next.disabled = true;
+  back.disabled = true;
+  next.textContent = 'Enviando…';
+  try {
+    await window.enviarICC(form, 'apoiadores');
+  } catch (failure) {
+    finished = false;
+    next.disabled = false;
+    back.disabled = false;
+    next.textContent = 'Tentar novamente';
+    error.textContent = failure instanceof TypeError ? 'O serviço de envio está indisponível.' : failure.message;
+    error.hidden = false;
+    return;
+  }
   form.reset();
+  delete form.dataset.payload;
   document.querySelector('.form-aside').hidden = true;
   form.hidden = true;
   const result = document.querySelector('#demo-result');
+  document.querySelector('.form-layout').classList.add('is-complete');
   result.hidden = false;
   result.querySelector('h2').focus();
 });
